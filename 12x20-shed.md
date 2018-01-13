@@ -10,10 +10,10 @@ If you double the thickness or number of joists in a floor, the distance the boa
 
 I want to span 12' but eastern white pine 2x6 can span 6′ 3″ when spaced 24" on center assuming normal loads.
 
-2x6 - 6'3"
-2x8 - 8′6″
-2x10 - 10'5"
-2x12 - 13'0"
+* 2x6 - 6'3"
+* 2x8 - 8′6″
+* 2x10 - 10'5"
+* 2x12 - 13'0"
 
 With a 20' run, that is 11 2x12's spaced 24" o.c. or 16 2x10's spaced 16" o.c. or joist laps, which look laborious and suspect.  I choose 16" o.c.
 
@@ -23,13 +23,14 @@ https://books.google.com/books?id=VRhIJ62L2jcC&pg=PT43&lpg=PT43&dq=mudsill+laps&
 
 Metal plates can join a single-plate mudsill.  Double-plate mudsill produces a better result.  The lower plate is pressure treated and sealed to the foundation (in theory).  The upper plate is non-pressure treated and shimmed and cross lapped for stability.
 
-Floor Joist Materials:
-24 blocks - foundation (assumes level ground w/in 8")
-16 2x6x8 - mud sill lower plate (pressure treated)
-16 2x6x8 - mud sill upper plate (non-treated, full perimeter is 64')
-4  2x6x8 - center beams (pressure treated block shims)
-8  2x6x8 - center beams (non-treated beams)
-32 2x10x8 - mud joists (laps)
-16 2x10x12 - to span 20' @ 16" o.c.
+## Floor Joist Materials:
+
+* 24 blocks - foundation (assumes level ground w/in 8")
+* 16 2x6x8 - mud sill lower plate (pressure treated)
+* 16 2x6x8 - mud sill upper plate (non-treated, full perimeter is 64')
+* 4  2x6x8 - center beams (pressure treated block shims)
+* 8  2x6x8 - center beams (non-treated beams)
+* 32 2x10x8 - mud joists (laps)
+* 16 2x10x12 - to span 20' @ 16" o.c.
 
 Unknown -- how do the corners come together?  Long edge shortened?  
