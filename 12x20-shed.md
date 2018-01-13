@@ -1,6 +1,10 @@
-Welcome to the floorplan wiki!
+I am an absolute beginner.  Don't bother reading further.
 
-https://www.todayshomeowner.com/floor-joist-spans-for-home-building-projects/
+From https://www.todayshomeowner.com/video/how-to-build-an-on-grade-shed-foundation/:
+
+Build foundation with concrete blocks.  The blocks are all that are needed to create a level surface.  Minimal digging to create a level surface.
+
+From https://www.todayshomeowner.com/floor-joist-spans-for-home-building-projects/:
 
 If you double the thickness or number of joists in a floor, the distance the boards can span will increase by approximately 25%. But if you double the width of the boards, the distance the joists can span increases between 80% to 100%, even though you’re using the same board feet of lumber.
 
