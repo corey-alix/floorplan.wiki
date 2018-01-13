@@ -15,9 +15,18 @@ I want to span 12' but eastern white pine 2x6 can span 6′ 3″ when spaced 24"
 2x10 - 10'5"
 2x12 - 13'0"
 
-With a 20' run, that is 11 2x12's spaced 24" o.c. or 16 2x10's spaced 16" o.c. or joist laps, which look laborious and suspect.  I choose 16" o.c..
+With a 20' run, that is 11 2x12's spaced 24" o.c. or 16 2x10's spaced 16" o.c. or joist laps, which look laborious and suspect.  I choose 16" o.c.
+
+A mudsill rests directly on concrete blocks and run perpendicular to the joists.  I'm not going to purchase a 20' board so I need an alternative.  
+
+https://books.google.com/books?id=VRhIJ62L2jcC&pg=PT43&lpg=PT43&dq=mudsill+laps&source=bl&ots=THeQMj_lCb&sig=D0ZR2qUT53PeRU7Z42Hjfu7kops&hl=en&sa=X&ved=0ahUKEwj-qN6osNXYAhUUH2MKHZzZCPoQ6AEIQDAE#v=onepage&q=mudsill%20laps&f=false:
+
+Metal plates can join a single-plate mudsill.  Double-plate mudsill produces a better result.  The lower plate is pressure treated and sealed to the foundation (in theory).  The upper plate is non-pressure treated and shimmed and cross lapped for stability.
 
 Floor Joist Materials:
-? - mud sill
+6*4 blocks - foundation (assumes level ground w/in 8")
+16 2x6x8 - mud sill lower plate (full perimeter is 64')
+4 2x6x8 - center beams (pressure treated block shims)
+8 2x6x8 - center beams (non-treated beams)
 16 2x10x12 - to span 20' @ 16" o.c.
 
