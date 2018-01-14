@@ -23,14 +23,35 @@ https://books.google.com/books?id=VRhIJ62L2jcC&pg=PT43&lpg=PT43&dq=mudsill+laps&
 
 Metal plates can join a single-plate mudsill.  Double-plate mudsill produces a better result.  The lower plate is pressure treated and sealed to the foundation (in theory).  The upper plate is non-pressure treated and shimmed and cross lapped for stability.
 
+From https://www.shedking.net/shed-floors.html, 
+
+* Band Board - The longer boards that runs along the perpendicular to the ground
+* Rim Joist - The outside boards that run perpendicular to the Band Boards
+* Joist - Cross members perpendicular to band boards, rest on 4x4 skids (typically)
+* Skids - 4x4 foundation directly on ground (bad idea, right?)
+* Sheeting - generally 3/4" plywood
+
+
 ## Floor Joist Materials:
 
 * 24 blocks - foundation (assumes level ground w/in 8")
 * 16 2x6x8 - mud sill lower plate (pressure treated)
 * 16 2x6x8 - mud sill upper plate (non-treated, full perimeter is 64')
-* 4  2x6x8 - center beams (pressure treated block shims)
+* 1  2x6x8 - center beams (pressure treated block shims over 8 interior blocks)
 * 8  2x6x8 - center beams (non-treated beams)
 * 32 2x10x8 - mud joists (laps)
 * 16 2x10x12 - to span 20' @ 16" o.c.
 
-Unknown -- how do the corners come together?  Long edge shortened?  
+## Unknowns
+* how do the corners come together?  Long edge shortened?  
+* What is "full-depth solid blocking"?  I think it means a continuous board of the proper width.  
+* "Bridging" connects joists together, similar to solid blocking and increases floor rigidity?
+* What is maximum sqft for on-grade foundation?  Might be 200 SF and 12x20 exceeds this.
+* Need to anchor it?
+
+## Costs (Jan 2018):
+* Treated 2x10x12 16.57
+* Treated 2x10x8 10.37
+* Treated 2x6x8 6.27
+* Untreated 2x4x8 3.10
+* 23/32 sheathing 26.58
