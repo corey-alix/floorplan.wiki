@@ -13,3 +13,5 @@ Foundation
 * 60 2x6x8 non-treated - ceiling truss
 *  6 2x6x8 - 56 truss extension spacers (7")
 *  3 2x6x8 - 22 1' joist extensions
+* 38 sheets wall sheathing
+* 21 sheets roof sheathing
