@@ -11,3 +11,5 @@ Foundation
 * 11 2x10x16 joists - 2nd floor
 * 10 sheets flooring
 * 60 2x6x8 non-treated - ceiling truss
+*  6 2x6x8 - 56 truss extension spacers (7")
+*  3 2x6x8 - 22 1' joist extensions
